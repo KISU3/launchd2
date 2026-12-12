@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.16)
 project(launchd LANGUAGES C)
 
 if(NOT CMAKE_SYSTEM_NAME STREQUAL "Linux")
-    message(FATAL_ERROR "Velmatics launchd currently supports Linux only")
+    message(FATAL_ERROR "launchd currently supports Linux only")
 endif()
 
 set(CMAKE_C_STANDARD 11)
