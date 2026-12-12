@@ -70,32 +70,8 @@ struct managed_app {
     bool running;
 };
 
-/*
- * The miu repository is built separately. Keep this absolute path aligned
- * with the CMake build directory on the target Ubuntu host.
- */
-static char *const miu_argv[] = {
-    "miu",
-    NULL
-};
-
-static const struct app_config miu_app = {
-    .name = "miu",
-    .path = "/home/kisukim/Velmatics/miu-build/miu",
-    .argv = miu_argv,
-    .envp = NULL,
-    .working_directory = "/home/kisukim/Velmatics/miu",
-    .stdin_path = "/dev/null",
-    .stdout_path = NULL,
-    .stderr_path = NULL,
-    .set_gid = false,
-    .gid = 0,
-    .set_uid = false,
-    .uid = 0
-};
-
+/* Add configured application definitions to this registry. */
 static const struct app_config *const app_registry[] = {
-    &miu_app,
     NULL
 };
 
